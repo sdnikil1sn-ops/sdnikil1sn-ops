@@ -1,8 +1,8 @@
-<img src="assets/header.svg" alt="Nikil Line: a metro map of my projects" width="100%" />
+<img src="assets/header.svg" alt="Overview: a metro map of my projects" width="100%" />
 
 ## Hi, I'm Nikil
 
-I build full-stack, mobile and machine learning projects. Hop on and pick a station.
+I build full-stack,ai agents, mobile and machine learning projects. Hop on and pick a station.
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
